@@ -146,7 +146,6 @@ for gt_file in sorted(gt_dir.glob("*.json")):
 |--------|------|---:|----------:|-------:|
 | htmlsift mini | Neural | **0.863** | 0.857 | 0.915 |
 | rs-trafilatura | Rule+ML | 0.859 | 0.863 | 0.890 |
-| htmlsift base | Neural | 0.855 | 0.830 | 0.934 |
 | MinerU-HTML (0.6B) | Neural | 0.827 | 0.845 | 0.840 |
 | Trafilatura | Rule | 0.791 | 0.852 | 0.793 |
 | dom-smoothie | Rule | 0.762 | 0.806 | 0.768 |
@@ -160,15 +159,15 @@ for gt_file in sorted(gt_dir.glob("*.json")):
 
 ### F1 by Page Type (Development Set)
 
-| Page Type | htmlsift mini | rs-traf | htmlsift base | MinerU | Trafilatura | dom-smoothie | Readability |
-|-----------|--------------:|--------:|--------------:|-------:|------------:|-------------:|------------:|
-| Article | **0.944** | 0.932 | 0.934 | 0.928 | 0.926 | 0.908 | 0.825 |
-| Documentation | 0.922 | 0.932 | **0.937** | 0.838 | 0.888 | 0.868 | 0.736 |
-| Service | **0.862** | 0.844 | 0.861 | 0.824 | 0.763 | 0.714 | 0.604 |
-| Forum | 0.788 | **0.808** | 0.767 | 0.794 | 0.585 | 0.530 | 0.466 |
-| Collection | 0.693 | **0.716** | 0.666 | 0.506 | 0.553 | 0.504 | 0.445 |
-| Listing | 0.702 | 0.707 | **0.725** | 0.710 | 0.589 | 0.596 | 0.496 |
-| Product | **0.647** | 0.641 | 0.633 | 0.619 | 0.567 | 0.502 | 0.407 |
+| Page Type | htmlsift mini | rs-traf | MinerU | Trafilatura | dom-smoothie | Readability |
+|-----------|--------------:|--------:|-------:|------------:|-------------:|------------:|
+| Article | **0.944** | 0.932 | 0.928 | 0.926 | 0.908 | 0.825 |
+| Documentation | 0.922 | **0.932** | 0.838 | 0.888 | 0.868 | 0.736 |
+| Service | **0.862** | 0.844 | 0.824 | 0.763 | 0.714 | 0.604 |
+| Forum | 0.788 | **0.808** | 0.794 | 0.585 | 0.530 | 0.466 |
+| Collection | 0.693 | **0.716** | 0.506 | 0.553 | 0.504 | 0.445 |
+| Listing | 0.702 | 0.707 | **0.710** | 0.589 | 0.596 | 0.496 |
+| Product | **0.647** | 0.641 | 0.619 | 0.567 | 0.502 | 0.407 |
 
 **Key finding:** On articles, all top systems converge (F1 0.91-0.93). On structured page types, the gap widens to 20-30 points — forums, collections, products, and service pages are where web content extraction remains unsolved.
 
@@ -178,7 +177,6 @@ for gt_file in sorted(gt_dir.glob("*.json")):
 |--------|-------:|--------:|
 | htmlsift mini | **0.863** | 0.890 |
 | rs-trafilatura | 0.859 | **0.893** |
-| htmlsift base | 0.855 | 0.874 |
 | Trafilatura | 0.791 | 0.833 |
 | dom-smoothie | 0.762 | 0.808 |
 | Readability | 0.675 | 0.726 |
